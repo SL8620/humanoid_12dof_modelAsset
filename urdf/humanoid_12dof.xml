@@ -1,5 +1,5 @@
 <mujoco model="humanoid_12dof">
-  <compiler angle="radian" meshdir="../meshes/"/>
+  <compiler angle="radian" meshdir="../meshes/fast"/>
     <option timestep="0.001"  tolerance="1e-10" solver="Newton" jacobian="dense" cone="pyramidal" gravity="0 0 -9.81">  <!--integrator="RK4"  iteration="50"-->
         <flag contact="enable" energy="enable"/>
     </option>
